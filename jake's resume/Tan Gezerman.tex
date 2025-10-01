@@ -1,0 +1,192 @@
+%-------------------------
+% Resume in Latex
+% Author : Adapted for Tan Gezerman
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Tan Gezerman} \\ \vspace{1pt}
+    \small +90 (554) 490 99 43 $|$ \href{mailto:tangezerman@gmail.com}{\underline{tangezerman@gmail.com}} $|$ Kadıköy, İstanbul \\
+    \href{https://gezerman.github.io}{\underline{gezerman.github.io}} $|$ 
+    \href{https://www.linkedin.com/in/tan-gezerman}{\underline{linkedin.com/in/tan-gezerman}} $|$
+    \href{https://github.com/gezerman}{\underline{github.com/gezerman}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Bahçeşehir University}{Istanbul, Turkey}
+      {Bachelor of Science in Artificial Intelligence Engineering (English)}{Graduation Date: July 2024}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {AI Engineering Intern}{March 2025 -- June 2025}
+      {Blusense AI}{Vancouver, BC (Remote)}
+      \resumeItemListStart
+        \resumeItem{Trained \textbf{YOLO} family of models for acne type detection (blackheads, dark spots, nodules, papules, pustules, whiteheads) achieving \textbf{mAP50: 85.5\%, precision: 84.9\%, recall: 81.3\%}.}
+        \resumeItem{Engineered precise measurement system using image metadata for MRD1-2 and EAR values with \textbf{millimeter accuracy} for clinical assessment.}
+        \resumeItem{Designed and deployed Flask-based \textbf{REST API} for droopy eyelid detection with Swagger documentation.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Turkish Data Annotator}{Nov. 2024 -- Present}
+      {Outlier AI}{Remote}
+      \resumeItemListStart
+        \resumeItem{Wrote LLM \textbf{prompts (including undergraduate-level math problems)} to improve Turkish localization during \textbf{RLHF}.}
+        \resumeItem{Assessed and revised model responses to meet quality standards.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Intern}{July 2023 -- Aug. 2023}
+      {Mitsubishi Electric}{Umraniye, Istanbul}
+      \resumeItemListStart
+        \resumeItem{Developed demo using \textbf{OpenCV} and \textbf{Melfa Basic} for server-robot communication to solve mazes on printed paper.}
+        \resumeItem{Gained hands-on experience with industrial robots and contributed to company documentation.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Tissue Mask Generation with VGG-16 U-Net} $|$ \emph{Python, PyTorch, Gradio}}{\href{https://huggingface.co/spaces/tangezerman/U-net-Tissue-Mask-Generation}{Link}}
+      \resumeItemListStart
+        \resumeItem{Implemented VGG-16 U-Net with \textbf{Imagenet} weights for histopathology patch-based segmentation.}
+        \resumeItem{Achieved \textbf{96\% pixel accuracy} and \textbf{95\% IoU}.}
+        \resumeItem{Released Hugging Face Spaces \textbf{demo} and dataset (\textbf{290 GB+ images}).}
+        \resumeItem{Optimized patch creation using multiprocessing (\textbf{50\% faster}).}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Loan Repayment Prediction} $|$ \emph{Python, MLflow, XGBoost, Random Forest}}{\href{https://github.com/tangezerman/Loan-return-prediction}{Link}}
+      \resumeItemListStart
+        \resumeItem{Performed exploratory data analysis, preprocessing, and hyperparameter optimization with MLflow.}
+        \resumeItem{Compared algorithms (Random Forest, Decision Tree, XGBoost) achieving best result: \textbf{ROC AUC 93.7\%, Accuracy 86.9\%, Precision 86.2\%}.}
+        \resumeItem{Deployed on test server with REST API integration.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Chatbot for Radiology Students (Llama 2)} $|$ \emph{PEFT, RAG, Streamlit, Docker}}{}
+      \resumeItemListStart
+        \resumeItem{Trained quantized Llama 2 with \textbf{LoRA} for radiology domain.}
+        \resumeItem{Implemented \textbf{RAG} with ChromaDB and deployed Streamlit UI.}
+        \resumeItem{Containerized and deployed on Hugging Face Spaces using \textbf{Docker}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Turkish (Native), English (Professional)} \\
+     \textbf{Programming}{: Python, R, C++} \\
+     \textbf{Libraries/Frameworks}{: PyTorch, TensorFlow, OpenCV, Scikit-learn, Numpy, Pandas, Apache Airflow, LangChain, Matplotlib, Mediapipe, Polars} \\
+     \textbf{Skills}{: Exploratory Data Analysis, Transfer Learning, Machine Learning, SQL, MongoDB, Prompt Engineering, ETL Pipelines, OOP, ComfyUI, Automatic 1111} \\
+     \textbf{Certifications}{: Google Data Analytics Professional, Datacamp Biomedical Image Analysis in Python, IBM Machine Learning with Python}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,111 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{enumitem}
+\usepackage{geometry}
+\usepackage{hyperref}
+\geometry{margin=1in}
+
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+
+% Define section spacing
+\titlespacing*{\section}{0pt}{1ex}{0.5ex}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Tan Gezerman}} \\
+    \textbf{Artificial Intelligence Engineer}\\
+    tangezerman@gmail.com  | +90 (554) 490 99 43 | Kadıköy, İstanbul \\
+    \url{https://gezerman.github.io} \\
+    \url{www.linkedin.com/in/tan-gezerman} \\
+    \url{www.github.com/gezerman}
+\end{center}
+
+
+
+%-------------------- PROFESSIONAL SUMMARY --------------------%
+
+%-------------------- EDUCATION --------------------%
+\section*{Education}
+
+\textbf{Bachelor of Science in Artificial Intelligence (English)} \hfill \textit{Bahçeşehir University} \\
+\textit{Istanbul} \hfill \textit{Graduation Date: July 2024}
+
+
+%-------------------- EXPERIENCE --------------------%
+\section*{Experience}
+
+
+\noindent\textbf{AI Engineering Intern} \hfill \textit{Blusense AI} \\
+\noindent\textit{Vancouver BC, Remote} \hfill \textit{March 2025 – Now} 
+\begin{itemize}[leftmargin=0.15in]
+    \item Trained Yolo for blackheads, dark spot, nodules, papules, pustules, whiteheads detection \\
+    for the Smart Beauty app, achieving \textbf{mAP50: 85.5\%, precision: 84.9\%, recall: 81.3\%}. 
+    \item Using image metadata, engineered precise measurement system that calculates MRD1-2  \\
+    (Marginal Reflex Distance) and EAR (Eye Aspect Ratio) values with \textbf{millimeter accuracy} for clinical assessment.
+    \item Designed and deployed a Flask-based \textbf{REST API} for droopy eyelid detection and integrated swagger documentation.
+\end{itemize}
+
+
+\noindent\textbf{Turkish Freelance Writer} \hfill \textit{Outlier AI} \\
+\noindent\textit{Remote} \hfill \textit{November 2024 – Now} 
+\begin{itemize}[leftmargin=0.15in]
+    \item \textbf{Wrote LLM prompts (including graudate level math problems)} to enhance response quality for Turkish localization during \textbf{RLHF}.
+    \item Assessed LLM-generated responses based on specific metrics (such as \textbf{instruction following} and \textbf{conciseness}) and revised model
+    responses by rewriting them to meet quality standards.
+\end{itemize}
+
+
+\noindent\textbf{Intern} \hfill \textit{Mitsubishi Electric} \\
+\textit{Umraniye, Istanbul} \hfill \textit{July 2023 – August 2023} 
+\begin{itemize}[leftmargin=0.15in]
+    \item Developed a demo using \textbf{OpenCV} and \textbf{TCP} for robot communication to solve mazes on printed paper.
+    \item Gained hands-on experience applications involving industrial robots and computer vision.
+    \item Contributed to company documentation.
+\end{itemize}
+
+%-------------------- PROJECTS --------------------%
+\section*{Projects}
+
+\textbf{Tissue Mask Generation with VGG 16} 
+\begin{itemize}[leftmargin=0.15in]
+    \item Learned about popular methods in \textbf{histopathology} domain for \textbf{patch based models} and used VGG-16 U-Net with \textbf{Imagenet} weights.
+    \item Achieved \textbf{96\% pixel accuracy} and \textbf{95\% intersection over union}.
+    \item Utilizied multiprocessing for up to \textbf{50\% faster patch creation}.
+    \item Labeled a part of the dataset containing more than \textbf{290 GBs} of Images in total.
+\end{itemize}
+
+\noindent\textbf{Loan Repayment Prediction}
+\begin{itemize}[leftmargin=0.15in]
+    \item Performed exploratory data analysis and preprocessing.
+    \item Simulated a data pipeline with \textbf{Mlflow} and did \textbf{hyperparameter search}, compared algorithms; 
+    \textbf{Random Forest, Decision Tree, XGBoost} 
+    and achieved best result of \textbf{ROC AUC: 93.7\%}, \textbf{accuracy: 86.9\%}, \textbf{precision: 86.2\%}. 
+    \item Deployed the model on test server using \textbf{REST api} integration of Mlflow.
+\end{itemize}
+
+\noindent\textbf{Chatbot for Radiology Students using Llama 2}
+\begin{itemize}[leftmargin=0.15in]
+    \item \textbf{Fine-tuned} Llama 2 for the radiology domain using \textbf{RAG}.
+    \item Containerized and deployed the application on Hugging Face Spaces.
+\end{itemize}
+
+\noindent\textbf{Library Backend}
+\begin{itemize}[leftmargin=0.15in]
+    \item Used \textbf{OOP} concepts and \textbf{Mongodb} for storing personnel info and customer info.
+    \item Wrote an ETL pipeline using \textbf{Apache Airflow} for keeping the system up to date.
+\end{itemize}
+
+%-------------------- SKILLS --------------------%
+\section*{Skills and Certifications}
+\begin{itemize}[leftmargin=0.15in]
+    \item \textbf{Languages}: Turkish\textbf{(Native)}, English\textbf{(Professional)}
+    \item \textbf{Programming Languages}: Python, R, C++
+    \item \textbf{Libraries}: PyTorch, TensorFlow, OpenCV, SciKit Learn, Numpy, Pandas, Apache Airflow
+    \item \textbf{Skills}: Exploratory Data Analysis, Transfer Learning, Machine Learning, SQL, Mongo DB, Prompt Engineering, ETL Pipelines, OOP
+    \item \textbf{Certificates}: Data Analytics Professional \textbf{(Google)}, Biomedical Image Analysis in Python, \textbf{(Datacamp)} 
+    Machine Learning with Python, \textbf{(IBM)}
+\end{itemize}
+
+\end{document}
